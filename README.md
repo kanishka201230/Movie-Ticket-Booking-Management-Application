@@ -639,7 +639,18 @@ Back to Top
 
 
 
-screenshot:
-
+Screenshot:
+Create Movie Ticket Request
 <img width="1362" height="566" alt="image" src="https://github.com/user-attachments/assets/84c6d6f4-35de-4134-a10e-5a0853438238" />
+Availablity
+<img width="1365" height="568" alt="image" src="https://github.com/user-attachments/assets/3d9226d3-3927-4d2d-8aa6-c621be4f8e53" />
+Approval
+<img width="1365" height="568" alt="image" src="https://github.com/user-attachments/assets/bbe4439b-02cf-4707-8294-1e0aa76c164e" />
+Resolution
+<img width="1365" height="564" alt="image" src="https://github.com/user-attachments/assets/ff280275-444a-4b37-bd26-45c5f1fc60ad" />
 
+---
+
+## 🎮 FINAL CHALLENGE UNLOCKED!
+
+You've read through comprehensive documentation. Now comes the real test:
